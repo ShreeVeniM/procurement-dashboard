@@ -1,0 +1,11 @@
+category_id,category_name,annual_budget_cad
+C001,Concrete & Masonry,4200000
+C002,Structural Steel,6800000
+C003,Electrical,3100000
+C004,Mechanical & HVAC,2900000
+C005,Lumber & Framing,2400000
+C006,Safety Equipment,800000
+C007,IT & Technology,1200000
+C008,Professional Services,1600000
+C009,Site Equipment Rental,3500000
+C010,Environmental Services,700000

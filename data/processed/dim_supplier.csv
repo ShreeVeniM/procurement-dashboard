@@ -1,0 +1,21 @@
+supplier_id,supplier_name,primary_category_id,province,preferred_supplier,on_time_delivery_rate,defect_rate,payment_terms_days,contract_expiry,supplier_tier
+S001,Summit Steel Works,C002,Alberta,True,0.91,0.0141,45,2026-06-30,B - Preferred
+S002,Prairie Concrete Co.,C001,Alberta,False,0.865,0.025,30,2026-05-12,C - Developing
+S003,Northern Electrical Ltd.,C003,British Columbia,True,0.933,0.013,45,2026-11-07,A - Strategic
+S004,Apex Mechanical Solutions,C004,Alberta,False,0.844,0.0319,15,2026-10-12,C - Developing
+S005,Rocky Mountain Lumber,C005,British Columbia,True,0.916,0.0176,30,2025-06-24,B - Preferred
+S006,SafeGuard Equipment Inc.,C006,Alberta,True,0.961,0.0048,30,2026-12-13,A - Strategic
+S007,TechBuild Systems,C007,Ontario,False,0.869,0.0229,15,2026-12-13,C - Developing
+S008,Horizon Consulting Group,C008,Alberta,True,0.955,0.0088,30,2026-04-01,A - Strategic
+S009,Atlas Equipment Rentals,C009,Alberta,False,0.809,0.0374,30,2025-05-21,C - Developing
+S010,GreenSite Environmental,C010,Alberta,True,0.97,0.006,30,2027-05-29,A - Strategic
+S011,Ironclad Steel Fabricators,C002,Saskatchewan,False,0.87,0.0226,15,2025-05-12,C - Developing
+S012,Western Ready Mix,C001,Alberta,False,0.866,0.0289,60,2026-11-16,C - Developing
+S013,Capital Electrical Services,C003,Alberta,True,0.92,0.0103,45,2025-01-12,B - Preferred
+S014,Northern HVAC Specialists,C004,Alberta,False,0.87,0.0183,30,2026-11-23,C - Developing
+S015,Timber Pro Supplies,C005,Alberta,False,0.841,0.0266,30,2027-06-09,C - Developing
+S016,ProSafety Direct,C006,Ontario,True,0.976,0.0086,15,2026-02-16,A - Strategic
+S017,CloudBuild Technologies,C007,British Columbia,True,0.914,0.0153,45,2026-07-10,B - Preferred
+S018,Strategic Advisory Partners,C008,Alberta,True,0.946,0.009,60,2027-08-01,A - Strategic
+S019,Prairie Equipment Corp.,C009,Saskatchewan,False,0.801,0.0412,30,2026-07-07,C - Developing
+S020,EcoServ Solutions,C010,Alberta,True,0.946,0.0061,60,2026-03-05,A - Strategic

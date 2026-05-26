@@ -1,0 +1,10 @@
+kpi,value,note
+Total PO Spend (Budget),"$19,442,198",Sum of PO amounts at issue
+Total PO Spend (Actual),"$19,491,872",Sum of invoiced amounts
+Spend Variance,"$+49,674","+ = overspend, - = saving"
+On-Time Delivery Rate,59.6%,Deliveries meeting required date
+Maverick Spend Rate,6.4%,% POs raised off-contract
+Savings Captured,1.73% of budget,From favourable price variances
+Late Invoice Rate,13.8%,% invoices paid after due date
+Avg Approval Cycle,5.4 days,PO issue to approval
+Top Supplier by Spend,Ironclad Steel Fabricators,12.9% of total actual spend
